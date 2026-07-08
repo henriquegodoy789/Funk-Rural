@@ -1,5 +1,7 @@
 # 🚜 Funk Rural
 
+![Tela Inicial](screenshots/tela-inicial.png)
+
 > Projeto desenvolvido para o **Agrinho 2025**, inspirado no estilo de Friday Night Funkin'.
 
 ## 📖 Sobre
@@ -19,6 +21,32 @@ A versão oficial submetida ao Agrinho 2025 pode ser acessada pelo editor online
 🔗 https://editor.p5js.org/henrique.carnelossi.godoy/full/WUEaJQ7W8
 
 > **Observação:** A reprodução local pode apresentar diferenças na reprodução automática de áudio devido às políticas atuais dos navegadores. A versão acima corresponde ao projeto original enviado ao concurso.
+
+---
+
+## 📸 Screenshots
+
+### Introdução
+
+![Introdução](screenshots/introducao.png)
+
+### Gameplay
+
+#### Batalha contra Sonic
+
+![Sonic](screenshots/gameplay-sonic.png)
+
+#### Batalha contra o Fazendeiro
+
+![Fazendeiro](screenshots/gameplay-fazendeiro.png)
+
+### Vitória
+
+![Vitória](screenshots/vitoria.png)
+
+### Créditos
+
+![Créditos](screenshots/creditos.png)
 
 ---
 
