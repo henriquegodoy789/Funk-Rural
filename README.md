@@ -36,7 +36,7 @@ A versão oficial submetida ao Agrinho 2025 pode ser acessada pelo editor online
 
 ![Sonic](screenshots/gameplay-sonic.png)
 
-#### Batalha contra o Fazendeiro
+#### Batalha como o Fazendeiro
 
 ![Fazendeiro](screenshots/gameplay-fazendeiro.png)
 
